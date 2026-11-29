@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-11-28T09:57:03Z",
+  "aggiornato": "2026-11-29T01:16:52Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1008,7 +1008,7 @@ window.DATI = {
       "gol_ospite": null,
       "ufficioso": false,
       "spostata": false,
-      "campo": "ORATORIO JOLLY ORZINUOVI VIA XXV APRILE - ORZINUOVI BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
