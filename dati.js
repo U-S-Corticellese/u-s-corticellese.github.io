@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-11-29T01:16:52Z",
+  "aggiornato": "2026-11-29T15:52:18Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1004,9 +1004,9 @@ window.DATI = {
       "data": "28/11/2026",
       "ora": "18:30",
       "codice": "2026101AA1004",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 2,
+      "gol_ospite": 2,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -2766,27 +2766,27 @@ window.DATI = {
     {
       "posizione": 3,
       "squadra": "JOLLY ORZI A",
-      "punti": 19,
-      "giocate": 9,
+      "punti": 20,
+      "giocate": 10,
       "vinte": 6,
-      "pareggiate": 1,
+      "pareggiate": 2,
       "perse": 2,
       "penalita": 0,
-      "gol_fatti": 38,
-      "gol_subiti": 22,
-      "ufficiosa": false
+      "gol_fatti": 40,
+      "gol_subiti": 24,
+      "ufficiosa": true
     },
     {
       "posizione": 4,
       "squadra": "VEROLAVECCHIA",
-      "punti": 18,
-      "giocate": 9,
+      "punti": 19,
+      "giocate": 10,
       "vinte": 5,
-      "pareggiate": 3,
+      "pareggiate": 4,
       "perse": 1,
       "penalita": 0,
-      "gol_fatti": 44,
-      "gol_subiti": 31,
+      "gol_fatti": 46,
+      "gol_subiti": 33,
       "ufficiosa": true
     },
     {
