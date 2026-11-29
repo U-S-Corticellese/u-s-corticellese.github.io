@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-11-29T15:52:18Z",
+  "aggiornato": "2026-11-29T21:54:33Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1019,9 +1019,9 @@ window.DATI = {
       "data": "27/11/2026",
       "ora": "21:15",
       "codice": "2026101AA1005",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 6,
+      "gol_ospite": 3,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
