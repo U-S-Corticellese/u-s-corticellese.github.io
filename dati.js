@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-11-30T01:23:44Z",
+  "aggiornato": "2026-11-30T10:29:44Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1034,9 +1034,9 @@ window.DATI = {
       "data": "29/11/2026",
       "ora": "11:00",
       "codice": "2026101AA1006",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 3,
+      "gol_ospite": 3,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -2870,18 +2870,31 @@ window.DATI = {
     {
       "posizione": 11,
       "squadra": "GAMBARA 025",
-      "punti": 7,
-      "giocate": 9,
+      "punti": 8,
+      "giocate": 10,
       "vinte": 2,
-      "pareggiate": 1,
+      "pareggiate": 2,
       "perse": 6,
       "penalita": 0,
-      "gol_fatti": 33,
-      "gol_subiti": 51,
-      "ufficiosa": false
+      "gol_fatti": 36,
+      "gol_subiti": 54,
+      "ufficiosa": true
     },
     {
       "posizione": 12,
+      "squadra": "CORTICELLESE",
+      "punti": 7,
+      "giocate": 10,
+      "vinte": 1,
+      "pareggiate": 4,
+      "perse": 5,
+      "penalita": 0,
+      "gol_fatti": 29,
+      "gol_subiti": 37,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 13,
       "squadra": "ASD CIVIDALE",
       "punti": 7,
       "giocate": 9,
@@ -2894,7 +2907,7 @@ window.DATI = {
       "ufficiosa": true
     },
     {
-      "posizione": 13,
+      "posizione": 14,
       "squadra": "VILLAUNITED",
       "punti": 6,
       "giocate": 9,
@@ -2905,19 +2918,6 @@ window.DATI = {
       "gol_fatti": 31,
       "gol_subiti": 51,
       "ufficiosa": true
-    },
-    {
-      "posizione": 14,
-      "squadra": "CORTICELLESE",
-      "punti": 6,
-      "giocate": 9,
-      "vinte": 1,
-      "pareggiate": 3,
-      "perse": 5,
-      "penalita": 0,
-      "gol_fatti": 26,
-      "gol_subiti": 34,
-      "ufficiosa": false
     }
   ]
 };
