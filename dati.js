@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-11-29T21:54:33Z",
+  "aggiornato": "2026-11-30T01:23:44Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1038,7 +1038,7 @@ window.DATI = {
       "gol_ospite": null,
       "ufficioso": false,
       "spostata": false,
-      "campo": "ORATORIO CORTICELLE P. VIA ALESSANDRO MANZONI - CORTICELLE PIEVE DEL BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
@@ -2778,6 +2778,19 @@ window.DATI = {
     },
     {
       "posizione": 4,
+      "squadra": "CASTELNUOVO 05",
+      "punti": 19,
+      "giocate": 10,
+      "vinte": 6,
+      "pareggiate": 1,
+      "perse": 3,
+      "penalita": 0,
+      "gol_fatti": 55,
+      "gol_subiti": 51,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 5,
       "squadra": "VEROLAVECCHIA",
       "punti": 19,
       "giocate": 10,
@@ -2788,19 +2801,6 @@ window.DATI = {
       "gol_fatti": 46,
       "gol_subiti": 33,
       "ufficiosa": true
-    },
-    {
-      "posizione": 5,
-      "squadra": "CASTELNUOVO 05",
-      "punti": 16,
-      "giocate": 9,
-      "vinte": 5,
-      "pareggiate": 1,
-      "perse": 3,
-      "penalita": 0,
-      "gol_fatti": 49,
-      "gol_subiti": 48,
-      "ufficiosa": false
     },
     {
       "posizione": 6,
@@ -2897,14 +2897,14 @@ window.DATI = {
       "posizione": 13,
       "squadra": "VILLAUNITED",
       "punti": 6,
-      "giocate": 8,
+      "giocate": 9,
       "vinte": 2,
       "pareggiate": 0,
-      "perse": 6,
+      "perse": 7,
       "penalita": 0,
-      "gol_fatti": 28,
-      "gol_subiti": 45,
-      "ufficiosa": false
+      "gol_fatti": 31,
+      "gol_subiti": 51,
+      "ufficiosa": true
     },
     {
       "posizione": 14,
