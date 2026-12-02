@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-02T02:13:37Z",
+  "aggiornato": "2026-12-02T14:17:10Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -794,9 +794,9 @@ window.DATI = {
       "data": "01/12/2026",
       "ora": "21:00",
       "codice": "2026101AA0804",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 5,
+      "gol_ospite": 4,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -1737,12 +1737,12 @@ window.DATI = {
       "casa": "AUDAX BORGO",
       "ospite": "U.S. CIGOLESE",
       "data": "06/02/2027",
-      "ora": "21:00",
+      "ora": "19:00",
       "codice": "2026101AR0404",
       "gol_casa": null,
       "gol_ospite": null,
       "ufficioso": false,
-      "spostata": false,
+      "spostata": true,
       "campo": "BORGOSOTTO VIA GIROLAMO ARRIGHINI - MONTICHIARI BS"
     },
     {
@@ -2869,6 +2869,19 @@ window.DATI = {
     },
     {
       "posizione": 11,
+      "squadra": "ASD CIVIDALE",
+      "punti": 10,
+      "giocate": 10,
+      "vinte": 3,
+      "pareggiate": 1,
+      "perse": 6,
+      "penalita": 0,
+      "gol_fatti": 27,
+      "gol_subiti": 36,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 12,
       "squadra": "GAMBARA 025",
       "punti": 8,
       "giocate": 10,
@@ -2881,7 +2894,7 @@ window.DATI = {
       "ufficiosa": true
     },
     {
-      "posizione": 12,
+      "posizione": 13,
       "squadra": "CORTICELLESE",
       "punti": 7,
       "giocate": 10,
@@ -2894,29 +2907,16 @@ window.DATI = {
       "ufficiosa": true
     },
     {
-      "posizione": 13,
-      "squadra": "ASD CIVIDALE",
-      "punti": 7,
-      "giocate": 9,
-      "vinte": 2,
-      "pareggiate": 1,
-      "perse": 6,
-      "penalita": 0,
-      "gol_fatti": 22,
-      "gol_subiti": 32,
-      "ufficiosa": true
-    },
-    {
       "posizione": 14,
       "squadra": "VILLAUNITED",
       "punti": 6,
-      "giocate": 9,
+      "giocate": 10,
       "vinte": 2,
       "pareggiate": 0,
-      "perse": 7,
+      "perse": 8,
       "penalita": 0,
-      "gol_fatti": 31,
-      "gol_subiti": 51,
+      "gol_fatti": 35,
+      "gol_subiti": 56,
       "ufficiosa": true
     }
   ]
