@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-03T22:49:06Z",
+  "aggiornato": "2026-12-04T02:23:28Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1068,7 +1068,7 @@ window.DATI = {
       "gol_ospite": 0,
       "ufficioso": true,
       "spostata": false,
-      "campo": "ORATORIO GAMBARA VIA BAZZONI - GAMBARA BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
@@ -1128,7 +1128,7 @@ window.DATI = {
       "gol_ospite": 4,
       "ufficioso": true,
       "spostata": false,
-      "campo": "CAMPO OR. SAN DOMENICO SAVIO VIA DELLO STADIO 1 - CAPRIANO DEL COLLE BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
