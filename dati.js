@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-04T02:23:28Z",
+  "aggiornato": "2026-12-04T13:28:15Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1272,7 +1272,7 @@ window.DATI = {
       "casa": "GAMBARA 025",
       "ospite": "VILLAUNITED",
       "data": "19/12/2026",
-      "ora": "21:00",
+      "ora": "19:30",
       "codice": "2026101AA1301",
       "gol_casa": null,
       "gol_ospite": null,
