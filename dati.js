@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-05T01:30:34Z",
+  "aggiornato": "2026-12-05T09:59:57Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1094,9 +1094,9 @@ window.DATI = {
       "data": "04/12/2026",
       "ora": "20:45",
       "codice": "2026101AA1103",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 9,
+      "gol_ospite": 2,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -2765,6 +2765,19 @@ window.DATI = {
     },
     {
       "posizione": 3,
+      "squadra": "VEROLAVECCHIA",
+      "punti": 22,
+      "giocate": 11,
+      "vinte": 6,
+      "pareggiate": 4,
+      "perse": 1,
+      "penalita": 0,
+      "gol_fatti": 55,
+      "gol_subiti": 35,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 4,
       "squadra": "JOLLY ORZI A",
       "punti": 20,
       "giocate": 10,
@@ -2777,30 +2790,17 @@ window.DATI = {
       "ufficiosa": false
     },
     {
-      "posizione": 4,
+      "posizione": 5,
       "squadra": "CASTELNUOVO 05",
       "punti": 19,
-      "giocate": 10,
+      "giocate": 11,
       "vinte": 6,
       "pareggiate": 1,
-      "perse": 3,
+      "perse": 4,
       "penalita": 0,
-      "gol_fatti": 55,
-      "gol_subiti": 51,
-      "ufficiosa": false
-    },
-    {
-      "posizione": 5,
-      "squadra": "VEROLAVECCHIA",
-      "punti": 19,
-      "giocate": 10,
-      "vinte": 5,
-      "pareggiate": 4,
-      "perse": 1,
-      "penalita": 0,
-      "gol_fatti": 46,
-      "gol_subiti": 33,
-      "ufficiosa": false
+      "gol_fatti": 57,
+      "gol_subiti": 60,
+      "ufficiosa": true
     },
     {
       "posizione": 6,
