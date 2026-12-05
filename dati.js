@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-04T13:28:15Z",
+  "aggiornato": "2026-12-05T01:30:34Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1098,7 +1098,7 @@ window.DATI = {
       "gol_ospite": null,
       "ufficioso": false,
       "spostata": false,
-      "campo": "ORAT. VEROLAVECCHIA VIA VITTORIO VENETO - VEROLAVECCHIA BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
@@ -1113,7 +1113,7 @@ window.DATI = {
       "gol_ospite": null,
       "ufficioso": false,
       "spostata": false,
-      "campo": "ORAT S GIUSTINA MONTICH VIA SANTA GIUSTINA - MONTICHIARI BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
@@ -1143,7 +1143,7 @@ window.DATI = {
       "gol_ospite": null,
       "ufficioso": false,
       "spostata": false,
-      "campo": "ORATORIO CORZANO VIA ALCIDE DE GASPERI - CORZANO BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
@@ -1154,11 +1154,11 @@ window.DATI = {
       "data": "04/12/2026",
       "ora": "20:30",
       "codice": "2026101AA1107",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 4,
+      "gol_ospite": 1,
+      "ufficioso": true,
       "spostata": false,
-      "campo": "C.S. COMUNALE CIGOLE VIA DEI GELSI - CIGOLE BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
@@ -2739,6 +2739,19 @@ window.DATI = {
   "classifica": [
     {
       "posizione": 1,
+      "squadra": "U.S. CIGOLESE",
+      "punti": 26,
+      "giocate": 11,
+      "vinte": 8,
+      "pareggiate": 2,
+      "perse": 1,
+      "penalita": 0,
+      "gol_fatti": 45,
+      "gol_subiti": 21,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 2,
       "squadra": "R.G.S.FRANC.A",
       "punti": 24,
       "giocate": 10,
@@ -2748,19 +2761,6 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 68,
       "gol_subiti": 28,
-      "ufficiosa": false
-    },
-    {
-      "posizione": 2,
-      "squadra": "U.S. CIGOLESE",
-      "punti": 23,
-      "giocate": 10,
-      "vinte": 7,
-      "pareggiate": 2,
-      "perse": 1,
-      "penalita": 0,
-      "gol_fatti": 41,
-      "gol_subiti": 20,
       "ufficiosa": false
     },
     {
@@ -2806,14 +2806,14 @@ window.DATI = {
       "posizione": 6,
       "squadra": "ASD SAN PAOLO",
       "punti": 14,
-      "giocate": 10,
+      "giocate": 11,
       "vinte": 4,
       "pareggiate": 2,
-      "perse": 4,
+      "perse": 5,
       "penalita": 0,
-      "gol_fatti": 34,
-      "gol_subiti": 47,
-      "ufficiosa": false
+      "gol_fatti": 35,
+      "gol_subiti": 51,
+      "ufficiosa": true
     },
     {
       "posizione": 7,
