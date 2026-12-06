@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-06T01:18:30Z",
+  "aggiornato": "2026-12-06T09:58:48Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1079,9 +1079,9 @@ window.DATI = {
       "data": "05/12/2026",
       "ora": "20:30",
       "codice": "2026101AA1102",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 7,
+      "gol_ospite": 2,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -1109,9 +1109,9 @@ window.DATI = {
       "data": "04/12/2026",
       "ora": "20:45",
       "codice": "2026101AA1104",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 6,
+      "gol_ospite": 4,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -1139,9 +1139,9 @@ window.DATI = {
       "data": "04/12/2026",
       "ora": "20:45",
       "codice": "2026101AA1106",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 4,
+      "gol_ospite": 7,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -2739,6 +2739,19 @@ window.DATI = {
   "classifica": [
     {
       "posizione": 1,
+      "squadra": "R.G.S.FRANC.A",
+      "punti": 27,
+      "giocate": 11,
+      "vinte": 9,
+      "pareggiate": 0,
+      "perse": 2,
+      "penalita": 0,
+      "gol_fatti": 74,
+      "gol_subiti": 32,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 2,
       "squadra": "U.S. CIGOLESE",
       "punti": 26,
       "giocate": 11,
@@ -2749,19 +2762,6 @@ window.DATI = {
       "gol_fatti": 45,
       "gol_subiti": 21,
       "ufficiosa": true
-    },
-    {
-      "posizione": 2,
-      "squadra": "R.G.S.FRANC.A",
-      "punti": 24,
-      "giocate": 10,
-      "vinte": 8,
-      "pareggiate": 0,
-      "perse": 2,
-      "penalita": 0,
-      "gol_fatti": 68,
-      "gol_subiti": 28,
-      "ufficiosa": false
     },
     {
       "posizione": 3,
@@ -2780,14 +2780,14 @@ window.DATI = {
       "posizione": 4,
       "squadra": "JOLLY ORZI A",
       "punti": 20,
-      "giocate": 10,
+      "giocate": 11,
       "vinte": 6,
       "pareggiate": 2,
-      "perse": 2,
+      "perse": 3,
       "penalita": 0,
-      "gol_fatti": 40,
-      "gol_subiti": 24,
-      "ufficiosa": false
+      "gol_fatti": 44,
+      "gol_subiti": 30,
+      "ufficiosa": true
     },
     {
       "posizione": 5,
@@ -2804,6 +2804,19 @@ window.DATI = {
     },
     {
       "posizione": 6,
+      "squadra": "SG CASAGLIA",
+      "punti": 16,
+      "giocate": 11,
+      "vinte": 5,
+      "pareggiate": 1,
+      "perse": 5,
+      "penalita": 0,
+      "gol_fatti": 50,
+      "gol_subiti": 48,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 7,
       "squadra": "ASD SAN PAOLO",
       "punti": 14,
       "giocate": 11,
@@ -2814,19 +2827,6 @@ window.DATI = {
       "gol_fatti": 35,
       "gol_subiti": 51,
       "ufficiosa": true
-    },
-    {
-      "posizione": 7,
-      "squadra": "SG CASAGLIA",
-      "punti": 13,
-      "giocate": 10,
-      "vinte": 4,
-      "pareggiate": 1,
-      "perse": 5,
-      "penalita": 0,
-      "gol_fatti": 43,
-      "gol_subiti": 44,
-      "ufficiosa": false
     },
     {
       "posizione": 8,
@@ -2858,14 +2858,14 @@ window.DATI = {
       "posizione": 10,
       "squadra": "CSI CORZANO",
       "punti": 12,
-      "giocate": 10,
+      "giocate": 11,
       "vinte": 3,
       "pareggiate": 3,
-      "perse": 4,
+      "perse": 5,
       "penalita": 0,
-      "gol_fatti": 47,
-      "gol_subiti": 57,
-      "ufficiosa": false
+      "gol_fatti": 51,
+      "gol_subiti": 64,
+      "ufficiosa": true
     },
     {
       "posizione": 11,
@@ -2895,28 +2895,28 @@ window.DATI = {
     },
     {
       "posizione": 13,
-      "squadra": "CORTICELLESE",
-      "punti": 7,
-      "giocate": 10,
-      "vinte": 1,
-      "pareggiate": 4,
-      "perse": 5,
-      "penalita": 0,
-      "gol_fatti": 29,
-      "gol_subiti": 37,
-      "ufficiosa": false
-    },
-    {
-      "posizione": 14,
       "squadra": "VILLAUNITED",
-      "punti": 6,
-      "giocate": 10,
-      "vinte": 2,
+      "punti": 9,
+      "giocate": 11,
+      "vinte": 3,
       "pareggiate": 0,
       "perse": 8,
       "penalita": 0,
-      "gol_fatti": 35,
-      "gol_subiti": 56,
+      "gol_fatti": 42,
+      "gol_subiti": 58,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 14,
+      "squadra": "CORTICELLESE",
+      "punti": 7,
+      "giocate": 11,
+      "vinte": 1,
+      "pareggiate": 4,
+      "perse": 6,
+      "penalita": 0,
+      "gol_fatti": 31,
+      "gol_subiti": 44,
       "ufficiosa": true
     }
   ]
