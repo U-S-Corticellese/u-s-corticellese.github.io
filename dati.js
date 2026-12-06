@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-05T09:59:57Z",
+  "aggiornato": "2026-12-06T01:18:30Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1083,7 +1083,7 @@ window.DATI = {
       "gol_ospite": null,
       "ufficioso": false,
       "spostata": false,
-      "campo": "C.S. VILLACHIARA VIA MATTEOTTI - VILLACHIARA BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
