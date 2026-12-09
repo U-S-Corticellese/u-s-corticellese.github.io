@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-06T09:58:48Z",
+  "aggiornato": "2026-12-09T22:20:09Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -796,7 +796,7 @@ window.DATI = {
       "codice": "2026101AA0804",
       "gol_casa": 5,
       "gol_ospite": 4,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1081,7 +1081,7 @@ window.DATI = {
       "codice": "2026101AA1102",
       "gol_casa": 7,
       "gol_ospite": 2,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1096,7 +1096,7 @@ window.DATI = {
       "codice": "2026101AA1103",
       "gol_casa": 9,
       "gol_ospite": 2,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1111,7 +1111,7 @@ window.DATI = {
       "codice": "2026101AA1104",
       "gol_casa": 6,
       "gol_ospite": 4,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1126,7 +1126,7 @@ window.DATI = {
       "codice": "2026101AA1105",
       "gol_casa": 7,
       "gol_ospite": 4,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1141,7 +1141,7 @@ window.DATI = {
       "codice": "2026101AA1106",
       "gol_casa": 4,
       "gol_ospite": 7,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1156,7 +1156,7 @@ window.DATI = {
       "codice": "2026101AA1107",
       "gol_casa": 4,
       "gol_ospite": 1,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -2748,7 +2748,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 74,
       "gol_subiti": 32,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 2,
@@ -2761,7 +2761,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 45,
       "gol_subiti": 21,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 3,
@@ -2774,7 +2774,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 55,
       "gol_subiti": 35,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 4,
@@ -2787,7 +2787,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 44,
       "gol_subiti": 30,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 5,
@@ -2800,7 +2800,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 57,
       "gol_subiti": 60,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 6,
@@ -2813,7 +2813,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 50,
       "gol_subiti": 48,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 7,
@@ -2826,23 +2826,10 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 35,
       "gol_subiti": 51,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 8,
-      "squadra": "AUDAX BORGO",
-      "punti": 13,
-      "giocate": 11,
-      "vinte": 4,
-      "pareggiate": 1,
-      "perse": 6,
-      "penalita": 0,
-      "gol_fatti": 38,
-      "gol_subiti": 44,
-      "ufficiosa": true
-    },
-    {
-      "posizione": 9,
       "squadra": "OR. CAPRIANO",
       "punti": 13,
       "giocate": 11,
@@ -2852,6 +2839,19 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 41,
       "gol_subiti": 46,
+      "ufficiosa": false
+    },
+    {
+      "posizione": 9,
+      "squadra": "AUDAX BORGO",
+      "punti": 13,
+      "giocate": 11,
+      "vinte": 4,
+      "pareggiate": 1,
+      "perse": 6,
+      "penalita": 0,
+      "gol_fatti": 38,
+      "gol_subiti": 44,
       "ufficiosa": true
     },
     {
@@ -2865,7 +2865,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 51,
       "gol_subiti": 64,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 11,
@@ -2878,23 +2878,10 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 31,
       "gol_subiti": 43,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 12,
-      "squadra": "GAMBARA 025",
-      "punti": 9,
-      "giocate": 11,
-      "vinte": 2,
-      "pareggiate": 3,
-      "perse": 6,
-      "penalita": 0,
-      "gol_fatti": 36,
-      "gol_subiti": 54,
-      "ufficiosa": true
-    },
-    {
-      "posizione": 13,
       "squadra": "VILLAUNITED",
       "punti": 9,
       "giocate": 11,
@@ -2904,6 +2891,19 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 42,
       "gol_subiti": 58,
+      "ufficiosa": false
+    },
+    {
+      "posizione": 13,
+      "squadra": "GAMBARA 025",
+      "punti": 9,
+      "giocate": 11,
+      "vinte": 2,
+      "pareggiate": 3,
+      "perse": 6,
+      "penalita": 0,
+      "gol_fatti": 36,
+      "gol_subiti": 54,
       "ufficiosa": true
     },
     {
@@ -2917,7 +2917,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 31,
       "gol_subiti": 44,
-      "ufficiosa": true
+      "ufficiosa": false
     }
   ]
 };
