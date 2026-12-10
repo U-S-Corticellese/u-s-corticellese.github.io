@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-09T22:20:09Z",
+  "aggiornato": "2026-12-10T13:54:26Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1061,14 +1061,14 @@ window.DATI = {
       "turno": 11,
       "casa": "GAMBARA 025",
       "ospite": "AUDAX BORGO",
-      "data": "03/12/2026",
+      "data": "05/01/2027",
       "ora": "21:00",
       "codice": "2026101AA1101",
-      "gol_casa": 0,
-      "gol_ospite": 0,
+      "gol_casa": null,
+      "gol_ospite": null,
       "ufficioso": true,
       "spostata": false,
-      "campo": null
+      "campo": "ORATORIO GAMBARA VIA BAZZONI - GAMBARA BS"
     },
     {
       "fase": "ANDATA",
