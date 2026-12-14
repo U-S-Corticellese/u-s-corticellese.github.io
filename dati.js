@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-13T13:18:39Z",
+  "aggiornato": "2026-12-14T05:39:29Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1229,11 +1229,11 @@ window.DATI = {
       "data": "13/12/2026",
       "ora": "11:00",
       "codice": "2026101AA1205",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 2,
+      "gol_ospite": 0,
+      "ufficioso": true,
       "spostata": false,
-      "campo": "ORATORIO CORTICELLE P. VIA ALESSANDRO MANZONI - CORTICELLE PIEVE DEL BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
@@ -2767,14 +2767,14 @@ window.DATI = {
       "posizione": 3,
       "squadra": "VEROLAVECCHIA",
       "punti": 22,
-      "giocate": 11,
+      "giocate": 12,
       "vinte": 6,
       "pareggiate": 4,
-      "perse": 1,
+      "perse": 2,
       "penalita": 0,
       "gol_fatti": 55,
-      "gol_subiti": 35,
-      "ufficiosa": false
+      "gol_subiti": 37,
+      "ufficiosa": true
     },
     {
       "posizione": 4,
@@ -2895,6 +2895,19 @@ window.DATI = {
     },
     {
       "posizione": 13,
+      "squadra": "CORTICELLESE",
+      "punti": 10,
+      "giocate": 12,
+      "vinte": 2,
+      "pareggiate": 4,
+      "perse": 6,
+      "penalita": 0,
+      "gol_fatti": 33,
+      "gol_subiti": 44,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 14,
       "squadra": "VILLAUNITED",
       "punti": 9,
       "giocate": 11,
@@ -2904,19 +2917,6 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 42,
       "gol_subiti": 58,
-      "ufficiosa": false
-    },
-    {
-      "posizione": 14,
-      "squadra": "CORTICELLESE",
-      "punti": 7,
-      "giocate": 11,
-      "vinte": 1,
-      "pareggiate": 4,
-      "perse": 6,
-      "penalita": 0,
-      "gol_fatti": 31,
-      "gol_subiti": 44,
       "ufficiosa": false
     }
   ]
