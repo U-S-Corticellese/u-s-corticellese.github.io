@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-14T05:39:29Z",
+  "aggiornato": "2026-12-15T01:27:15Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1199,9 +1199,9 @@ window.DATI = {
       "data": "12/12/2026",
       "ora": "18:30",
       "codice": "2026101AA1203",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 6,
+      "gol_ospite": 2,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -1244,9 +1244,9 @@ window.DATI = {
       "data": "12/12/2026",
       "ora": "19:00",
       "codice": "2026101AA1206",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 5,
+      "gol_ospite": 4,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -2765,6 +2765,19 @@ window.DATI = {
     },
     {
       "posizione": 3,
+      "squadra": "JOLLY ORZI A",
+      "punti": 23,
+      "giocate": 12,
+      "vinte": 7,
+      "pareggiate": 2,
+      "perse": 3,
+      "penalita": 0,
+      "gol_fatti": 50,
+      "gol_subiti": 32,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 4,
       "squadra": "VEROLAVECCHIA",
       "punti": 22,
       "giocate": 12,
@@ -2775,19 +2788,6 @@ window.DATI = {
       "gol_fatti": 55,
       "gol_subiti": 37,
       "ufficiosa": true
-    },
-    {
-      "posizione": 4,
-      "squadra": "JOLLY ORZI A",
-      "punti": 20,
-      "giocate": 11,
-      "vinte": 6,
-      "pareggiate": 2,
-      "perse": 3,
-      "penalita": 0,
-      "gol_fatti": 44,
-      "gol_subiti": 30,
-      "ufficiosa": false
     },
     {
       "posizione": 5,
@@ -2817,6 +2817,19 @@ window.DATI = {
     },
     {
       "posizione": 7,
+      "squadra": "AUDAX BORGO",
+      "punti": 16,
+      "giocate": 12,
+      "vinte": 5,
+      "pareggiate": 1,
+      "perse": 6,
+      "penalita": 0,
+      "gol_fatti": 43,
+      "gol_subiti": 48,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 8,
       "squadra": "CSI CORZANO",
       "punti": 15,
       "giocate": 12,
@@ -2829,7 +2842,7 @@ window.DATI = {
       "ufficiosa": true
     },
     {
-      "posizione": 8,
+      "posizione": 9,
       "squadra": "ASD SAN PAOLO",
       "punti": 14,
       "giocate": 12,
@@ -2842,29 +2855,16 @@ window.DATI = {
       "ufficiosa": true
     },
     {
-      "posizione": 9,
+      "posizione": 10,
       "squadra": "OR. CAPRIANO",
       "punti": 13,
-      "giocate": 11,
+      "giocate": 12,
       "vinte": 3,
       "pareggiate": 4,
-      "perse": 4,
+      "perse": 5,
       "penalita": 0,
-      "gol_fatti": 41,
-      "gol_subiti": 46,
-      "ufficiosa": false
-    },
-    {
-      "posizione": 10,
-      "squadra": "AUDAX BORGO",
-      "punti": 13,
-      "giocate": 11,
-      "vinte": 4,
-      "pareggiate": 1,
-      "perse": 6,
-      "penalita": 0,
-      "gol_fatti": 38,
-      "gol_subiti": 44,
+      "gol_fatti": 43,
+      "gol_subiti": 52,
       "ufficiosa": true
     },
     {
@@ -2910,14 +2910,14 @@ window.DATI = {
       "posizione": 14,
       "squadra": "VILLAUNITED",
       "punti": 9,
-      "giocate": 11,
+      "giocate": 12,
       "vinte": 3,
       "pareggiate": 0,
-      "perse": 8,
+      "perse": 9,
       "penalita": 0,
-      "gol_fatti": 42,
-      "gol_subiti": 58,
-      "ufficiosa": false
+      "gol_fatti": 46,
+      "gol_subiti": 63,
+      "ufficiosa": true
     }
   ]
 };
