@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-15T01:27:15Z",
+  "aggiornato": "2026-12-16T21:00:07Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1171,7 +1171,7 @@ window.DATI = {
       "codice": "2026101AA1201",
       "gol_casa": 3,
       "gol_ospite": 5,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1186,7 +1186,7 @@ window.DATI = {
       "codice": "2026101AA1202",
       "gol_casa": 2,
       "gol_ospite": 3,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1201,7 +1201,7 @@ window.DATI = {
       "codice": "2026101AA1203",
       "gol_casa": 6,
       "gol_ospite": 2,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1216,7 +1216,7 @@ window.DATI = {
       "codice": "2026101AA1204",
       "gol_casa": 3,
       "gol_ospite": 9,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1231,7 +1231,7 @@ window.DATI = {
       "codice": "2026101AA1205",
       "gol_casa": 2,
       "gol_ospite": 0,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1246,7 +1246,7 @@ window.DATI = {
       "codice": "2026101AA1206",
       "gol_casa": 5,
       "gol_ospite": 4,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -1261,7 +1261,7 @@ window.DATI = {
       "codice": "2026101AA1207",
       "gol_casa": 2,
       "gol_ospite": 3,
-      "ufficioso": true,
+      "ufficioso": false,
       "spostata": false,
       "campo": null
     },
@@ -2748,7 +2748,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 83,
       "gol_subiti": 35,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 2,
@@ -2761,7 +2761,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 50,
       "gol_subiti": 24,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 3,
@@ -2774,7 +2774,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 50,
       "gol_subiti": 32,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 4,
@@ -2787,7 +2787,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 55,
       "gol_subiti": 37,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 5,
@@ -2800,7 +2800,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 60,
       "gol_subiti": 69,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 6,
@@ -2813,7 +2813,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 53,
       "gol_subiti": 53,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 7,
@@ -2839,7 +2839,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 54,
       "gol_subiti": 66,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 9,
@@ -2852,7 +2852,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 37,
       "gol_subiti": 54,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 10,
@@ -2865,7 +2865,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 43,
       "gol_subiti": 52,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 11,
@@ -2891,7 +2891,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 33,
       "gol_subiti": 46,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 13,
@@ -2904,7 +2904,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 33,
       "gol_subiti": 44,
-      "ufficiosa": true
+      "ufficiosa": false
     },
     {
       "posizione": 14,
@@ -2917,7 +2917,7 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 46,
       "gol_subiti": 63,
-      "ufficiosa": true
+      "ufficiosa": false
     }
   ]
 };
