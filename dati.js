@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-16T21:00:07Z",
+  "aggiornato": "2026-12-17T01:46:22Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1368,7 +1368,7 @@ window.DATI = {
       "gol_ospite": null,
       "ufficioso": false,
       "spostata": false,
-      "campo": "PARROCCHIA TORBOLE CASAGLIA VIA DON SALVONI, 20 - TORBOLE CASAGLIA BS"
+      "campo": null
     },
     {
       "fase": "RITORNO",
