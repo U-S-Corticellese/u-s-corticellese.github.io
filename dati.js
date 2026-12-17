@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-17T01:46:22Z",
+  "aggiornato": "2026-12-17T09:41:37Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1364,9 +1364,9 @@ window.DATI = {
       "data": "16/12/2026",
       "ora": "20:30",
       "codice": "2026101AA1307",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 7,
+      "gol_ospite": 1,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -2805,15 +2805,15 @@ window.DATI = {
     {
       "posizione": 6,
       "squadra": "SG CASAGLIA",
-      "punti": 16,
-      "giocate": 12,
-      "vinte": 5,
+      "punti": 19,
+      "giocate": 13,
+      "vinte": 6,
       "pareggiate": 1,
       "perse": 6,
       "penalita": 0,
-      "gol_fatti": 53,
-      "gol_subiti": 53,
-      "ufficiosa": false
+      "gol_fatti": 60,
+      "gol_subiti": 54,
+      "ufficiosa": true
     },
     {
       "posizione": 7,
@@ -2845,14 +2845,14 @@ window.DATI = {
       "posizione": 9,
       "squadra": "ASD SAN PAOLO",
       "punti": 14,
-      "giocate": 12,
+      "giocate": 13,
       "vinte": 4,
       "pareggiate": 2,
-      "perse": 6,
+      "perse": 7,
       "penalita": 0,
-      "gol_fatti": 37,
-      "gol_subiti": 54,
-      "ufficiosa": false
+      "gol_fatti": 38,
+      "gol_subiti": 61,
+      "ufficiosa": true
     },
     {
       "posizione": 10,
