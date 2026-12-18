@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-18T05:12:02Z",
+  "aggiornato": "2026-12-18T12:34:54Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1289,9 +1289,9 @@ window.DATI = {
       "data": "17/12/2026",
       "ora": "20:45",
       "codice": "2026101AA1302",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 8,
+      "gol_ospite": 1,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -1349,9 +1349,9 @@ window.DATI = {
       "data": "17/12/2026",
       "ora": "20:30",
       "codice": "2026101AA1306",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 11,
+      "gol_ospite": 2,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -2739,6 +2739,19 @@ window.DATI = {
   "classifica": [
     {
       "posizione": 1,
+      "squadra": "U.S. CIGOLESE",
+      "punti": 32,
+      "giocate": 13,
+      "vinte": 10,
+      "pareggiate": 2,
+      "perse": 1,
+      "penalita": 0,
+      "gol_fatti": 61,
+      "gol_subiti": 26,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 2,
       "squadra": "R.G.S.FRANC.A",
       "punti": 30,
       "giocate": 12,
@@ -2751,20 +2764,20 @@ window.DATI = {
       "ufficiosa": false
     },
     {
-      "posizione": 2,
-      "squadra": "U.S. CIGOLESE",
-      "punti": 29,
-      "giocate": 12,
-      "vinte": 9,
-      "pareggiate": 2,
-      "perse": 1,
+      "posizione": 3,
+      "squadra": "VEROLAVECCHIA",
+      "punti": 25,
+      "giocate": 13,
+      "vinte": 7,
+      "pareggiate": 4,
+      "perse": 2,
       "penalita": 0,
-      "gol_fatti": 50,
-      "gol_subiti": 24,
-      "ufficiosa": false
+      "gol_fatti": 63,
+      "gol_subiti": 38,
+      "ufficiosa": true
     },
     {
-      "posizione": 3,
+      "posizione": 4,
       "squadra": "JOLLY ORZI A",
       "punti": 23,
       "giocate": 12,
@@ -2774,19 +2787,6 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 50,
       "gol_subiti": 32,
-      "ufficiosa": false
-    },
-    {
-      "posizione": 4,
-      "squadra": "VEROLAVECCHIA",
-      "punti": 22,
-      "giocate": 12,
-      "vinte": 6,
-      "pareggiate": 4,
-      "perse": 2,
-      "penalita": 0,
-      "gol_fatti": 55,
-      "gol_subiti": 37,
       "ufficiosa": false
     },
     {
@@ -2819,13 +2819,13 @@ window.DATI = {
       "posizione": 7,
       "squadra": "AUDAX BORGO",
       "punti": 16,
-      "giocate": 12,
+      "giocate": 13,
       "vinte": 5,
       "pareggiate": 1,
-      "perse": 6,
+      "perse": 7,
       "penalita": 0,
-      "gol_fatti": 43,
-      "gol_subiti": 48,
+      "gol_fatti": 44,
+      "gol_subiti": 56,
       "ufficiosa": true
     },
     {
@@ -2884,14 +2884,14 @@ window.DATI = {
       "posizione": 12,
       "squadra": "ASD CIVIDALE",
       "punti": 10,
-      "giocate": 12,
+      "giocate": 13,
       "vinte": 3,
       "pareggiate": 1,
-      "perse": 8,
+      "perse": 9,
       "penalita": 0,
-      "gol_fatti": 33,
-      "gol_subiti": 46,
-      "ufficiosa": false
+      "gol_fatti": 35,
+      "gol_subiti": 57,
+      "ufficiosa": true
     },
     {
       "posizione": 13,
