@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-17T09:41:37Z",
+  "aggiornato": "2026-12-18T05:12:02Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1292,8 +1292,8 @@ window.DATI = {
       "gol_casa": null,
       "gol_ospite": null,
       "ufficioso": false,
-      "spostata": true,
-      "campo": "ORAT. VEROLAVECCHIA VIA VITTORIO VENETO - VEROLAVECCHIA BS"
+      "spostata": false,
+      "campo": null
     },
     {
       "fase": "ANDATA",
@@ -1338,7 +1338,7 @@ window.DATI = {
       "gol_ospite": null,
       "ufficioso": false,
       "spostata": false,
-      "campo": "ORATORIO CORZANO VIA ALCIDE DE GASPERI - CORZANO BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
@@ -1353,7 +1353,7 @@ window.DATI = {
       "gol_ospite": null,
       "ufficioso": false,
       "spostata": false,
-      "campo": "C.S. COMUNALE CIGOLE VIA DEI GELSI - CIGOLE BS"
+      "campo": null
     },
     {
       "fase": "ANDATA",
