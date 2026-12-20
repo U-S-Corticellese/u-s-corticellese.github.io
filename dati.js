@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-20T04:52:13Z",
+  "aggiornato": "2026-12-20T12:03:25Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1274,9 +1274,9 @@ window.DATI = {
       "data": "19/12/2026",
       "ora": "19:30",
       "codice": "2026101AA1301",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 4,
+      "gol_ospite": 8,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -1319,9 +1319,9 @@ window.DATI = {
       "data": "18/12/2026",
       "ora": "20:45",
       "codice": "2026101AA1304",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 6,
+      "gol_ospite": 7,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -2792,15 +2792,15 @@ window.DATI = {
     {
       "posizione": 5,
       "squadra": "CASTELNUOVO 05",
-      "punti": 19,
-      "giocate": 12,
-      "vinte": 6,
+      "punti": 22,
+      "giocate": 13,
+      "vinte": 7,
       "pareggiate": 1,
       "perse": 5,
       "penalita": 0,
-      "gol_fatti": 60,
-      "gol_subiti": 69,
-      "ufficiosa": false
+      "gol_fatti": 67,
+      "gol_subiti": 75,
+      "ufficiosa": true
     },
     {
       "posizione": 6,
@@ -2858,30 +2858,43 @@ window.DATI = {
       "posizione": 10,
       "squadra": "OR. CAPRIANO",
       "punti": 13,
-      "giocate": 12,
+      "giocate": 13,
       "vinte": 3,
       "pareggiate": 4,
-      "perse": 5,
+      "perse": 6,
       "penalita": 0,
-      "gol_fatti": 43,
-      "gol_subiti": 52,
-      "ufficiosa": false
+      "gol_fatti": 49,
+      "gol_subiti": 59,
+      "ufficiosa": true
     },
     {
       "posizione": 11,
       "squadra": "GAMBARA 025",
       "punti": 12,
-      "giocate": 12,
+      "giocate": 13,
       "vinte": 3,
       "pareggiate": 3,
-      "perse": 6,
+      "perse": 7,
       "penalita": 0,
-      "gol_fatti": 39,
-      "gol_subiti": 56,
+      "gol_fatti": 43,
+      "gol_subiti": 64,
       "ufficiosa": true
     },
     {
       "posizione": 12,
+      "squadra": "VILLAUNITED",
+      "punti": 12,
+      "giocate": 13,
+      "vinte": 4,
+      "pareggiate": 0,
+      "perse": 9,
+      "penalita": 0,
+      "gol_fatti": 54,
+      "gol_subiti": 67,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 13,
       "squadra": "ASD CIVIDALE",
       "punti": 10,
       "giocate": 13,
@@ -2894,7 +2907,7 @@ window.DATI = {
       "ufficiosa": true
     },
     {
-      "posizione": 13,
+      "posizione": 14,
       "squadra": "CORTICELLESE",
       "punti": 10,
       "giocate": 12,
@@ -2904,19 +2917,6 @@ window.DATI = {
       "penalita": 0,
       "gol_fatti": 33,
       "gol_subiti": 44,
-      "ufficiosa": false
-    },
-    {
-      "posizione": 14,
-      "squadra": "VILLAUNITED",
-      "punti": 9,
-      "giocate": 12,
-      "vinte": 3,
-      "pareggiate": 0,
-      "perse": 9,
-      "penalita": 0,
-      "gol_fatti": 46,
-      "gol_subiti": 63,
       "ufficiosa": false
     }
   ]
