@@ -3,7 +3,7 @@ window.DATI = {
   "squadra": "CORTICELLESE",
   "campionato": "CSI Brescia · Calcio a 7 Open maschile · Serie A · Girone A",
   "fonte": "https://risultati.csi.brescia.it/albo/risultati-calendario-classifiche-squadre.html",
-  "aggiornato": "2026-12-20T12:03:25Z",
+  "aggiornato": "2026-12-21T15:00:11Z",
   "partite": [
     {
       "fase": "ANDATA",
@@ -1304,9 +1304,9 @@ window.DATI = {
       "data": "18/12/2026",
       "ora": "20:45",
       "codice": "2026101AA1303",
-      "gol_casa": null,
-      "gol_ospite": null,
-      "ufficioso": false,
+      "gol_casa": 13,
+      "gol_ospite": 5,
+      "ufficioso": true,
       "spostata": false,
       "campo": null
     },
@@ -2739,6 +2739,19 @@ window.DATI = {
   "classifica": [
     {
       "posizione": 1,
+      "squadra": "R.G.S.FRANC.A",
+      "punti": 33,
+      "giocate": 13,
+      "vinte": 11,
+      "pareggiate": 0,
+      "perse": 2,
+      "penalita": 0,
+      "gol_fatti": 96,
+      "gol_subiti": 40,
+      "ufficiosa": true
+    },
+    {
+      "posizione": 2,
       "squadra": "U.S. CIGOLESE",
       "punti": 32,
       "giocate": 13,
@@ -2749,19 +2762,6 @@ window.DATI = {
       "gol_fatti": 61,
       "gol_subiti": 26,
       "ufficiosa": true
-    },
-    {
-      "posizione": 2,
-      "squadra": "R.G.S.FRANC.A",
-      "punti": 30,
-      "giocate": 12,
-      "vinte": 10,
-      "pareggiate": 0,
-      "perse": 2,
-      "penalita": 0,
-      "gol_fatti": 83,
-      "gol_subiti": 35,
-      "ufficiosa": false
     },
     {
       "posizione": 3,
@@ -2910,14 +2910,14 @@ window.DATI = {
       "posizione": 14,
       "squadra": "CORTICELLESE",
       "punti": 10,
-      "giocate": 12,
+      "giocate": 13,
       "vinte": 2,
       "pareggiate": 4,
-      "perse": 6,
+      "perse": 7,
       "penalita": 0,
-      "gol_fatti": 33,
-      "gol_subiti": 44,
-      "ufficiosa": false
+      "gol_fatti": 38,
+      "gol_subiti": 57,
+      "ufficiosa": true
     }
   ]
 };
